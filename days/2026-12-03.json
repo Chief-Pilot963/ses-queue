@@ -1,0 +1,38 @@
+{
+ "дата": "2026-12-03",
+ "заданий": 3,
+ "задания": [
+  {
+   "date": "03.12.2026",
+   "time": "06:30",
+   "platform": "Pinterest",
+   "file": "pin_dec03.jpg",
+   "caption": "Breakfast while the rest of the street is asleep\n\nThe best hour in a house is before anyone else is up. Kettle, one plate, the window still dark. Twenty quiet minutes that belong to nobody but you. #breakfast #morningroutine #cozyhome #slowliving",
+   "link": "https://chief-pilot963.github.io/ses-landing/index.html",
+   "board": "Cozy Home Details",
+   "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
+   "note": "",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec03.jpg"
+  },
+  {
+   "date": "03.12.2026",
+   "time": "19:00",
+   "platform": "Facebook (Reels)",
+   "file": "fb_03_prizrak.mp4",
+   "caption": "I looked at forty apartments in three weeks. By number thirty-one I had a system: shoes off, one lap of the rooms, stand still and listen, then ask the awkward question. So I asked, dead serious, whether the ghost came with the bathroom or if that was extra. The owner looked at me for a long second — long enough that I started rehearsing an apology — and then she said: \"The ghost is included. But he only shows up when it's time to argue about the price.\" I checked the ceiling. I checked the door that creaked on its own. Then she said the price out loud and I understood she was charging for the whole package. Hands down the only deal I ever walked out of feeling like I won. Rent it is.",
+   "where": "Страница SES → Reels → загрузить файл → подпись",
+   "note": "вертикальное видео, выкладывать именно через поток Reels",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/fb_03_prizrak.mp4"
+  },
+  {
+   "date": "03.12.2026",
+   "time": "19:00",
+   "platform": "TikTok",
+   "file": "tt_03dec.mp4",
+   "caption": "First wall we painted.\n\nWe painted one wall first. Just one, to see if we had the nerve. It was a green nobody else liked. For a year the rest of the room stayed white and that wall stayed green, and every guest asked when we were going to finish it. We weren't. That wall was the only part of the house that was already ours.",
+   "where": "TikTok Studio → Upload → подпись из текста",
+   "note": "перед первой публикацией проверить профиль: выходили ли ролики 01 и 02 декабря",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/tt_03dec.mp4"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "дата": "2026-12-04",
+ "заданий": 3,
+ "задания": [
+  {
+   "date": "04.12.2026",
+   "time": "06:30",
+   "platform": "Pinterest",
+   "file": "pin_dec04.jpg",
+   "caption": "Coffee first, house second\n\nWe fix the house on weekends. Coffee happens every morning, whether the walls are painted or not. The kitchen counter is the one place that never looks like a construction site for long. #coffee #kitchen #homedecor #cozyhome",
+   "link": "https://chief-pilot963.github.io/ses-landing/index.html",
+   "board": "Cozy Home Details",
+   "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
+   "note": "",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec04.jpg"
+  },
+  {
+   "date": "04.12.2026",
+   "time": "19:00",
+   "platform": "Facebook (Reels)",
+   "file": "fb_05_derevya.mp4",
+   "caption": "Nobody warns you: your first spring in a new house comes with homework. You have to learn the names of the trees you just inherited. Ours turned out to be a birch that sheds twigs all winter, three cherry trees nobody has pruned since the eighties, and a maple that dumps red leaves over the whole of October. I raked those leaves for two weekends a year and complained about it loudly, and then one November I stopped mid-rake and realized I'd never once raked anything before in my life, because you don't rake a flat. And look — I don't own this house. The house owns me now. It has a list: gutters in April, cherries in June, leaves in October. I'm fine with that. I've never slept better in my life.",
+   "where": "Страница SES → Reels → загрузить файл → подпись",
+   "note": "вертикальное видео, выкладывать именно через поток Reels",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/fb_05_derevya.mp4"
+  },
+  {
+   "date": "04.12.2026",
+   "time": "19:00",
+   "platform": "TikTok",
+   "file": "tt_04dec.mp4",
+   "caption": "Dog at the backyard fence.\n\nThere's a dog on the other side of our fence. He knows my footsteps and he knows the sound of the back door. He doesn't bark at me. He just puts his nose through the gap and waits. His owner brought over a ladder in July and we fixed the shed roof together. That's how you meet a street: through the fence.",
+   "where": "TikTok Studio → Upload → подпись из текста",
+   "note": "перед первой публикацией проверить профиль: выходили ли ролики 01 и 02 декабря",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/tt_04dec.mp4"
+  }
+ ]
+}

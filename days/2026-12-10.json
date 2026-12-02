@@ -1,0 +1,38 @@
+{
+ "дата": "2026-12-10",
+ "заданий": 3,
+ "задания": [
+  {
+   "date": "10.12.2026",
+   "time": "06:30",
+   "platform": "Pinterest",
+   "file": "pin_dec10.jpg",
+   "caption": "The tree blooms whether we deserve it or not\n\nWe ignored the garden for a whole year — work, weather, excuses. The tree bloomed anyway, in May, with no help from us. Now I water it and pretend we're even. #garden #blossom #oldhouses #slowliving",
+   "link": "https://chief-pilot963.github.io/ses-landing/teams.html",
+   "board": "Old Houses",
+   "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
+   "note": "",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec10.jpg"
+  },
+  {
+   "date": "10.12.2026",
+   "time": "19:00",
+   "platform": "Facebook (Reels)",
+   "file": "fb_01_klyuch.mp4",
+   "caption": "Okay, here's the thing about homes: you never remember the square footage. You remember the smell. The house I grew up in smelled like wet coats in the hallway and my grandma's spices, every single October, and honestly? I lived for it. There was a radiator under the window that clicked twice before it warmed up, and I knew that sound better than my own name. We sold that house years ago. Mom kept the front door key anyway — \"just in case\" — and it hung by the phone in her kitchen for the next nineteen years, next to a tin of spare buttons, opening nothing at all. When she died we found it in the inside pocket of her handbag, the one for things she didn't want to lose. Some keys don't open anything. You just need to know you could.",
+   "where": "Страница SES → Reels → загрузить файл → подпись",
+   "note": "вертикальное видео, выкладывать именно через поток Reels",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/fb_01_klyuch.mp4"
+  },
+  {
+   "date": "10.12.2026",
+   "time": "19:00",
+   "platform": "TikTok",
+   "file": "tt_10dec.mp4",
+   "caption": "First thunderstorm on the porch.\n\nFirst real thunderstorm in this house, and we sat out on the porch for it, under the overhang, dry. Counting seconds between the flash and the thunder like kids. The rain came off the roof in one sheet right past our knees. Ten thousand dollars of roof and I finally understood what I paid for.",
+   "where": "TikTok Studio → Upload → подпись из текста",
+   "note": "перед первой публикацией проверить профиль: выходили ли ролики 01 и 02 декабря",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/tt_10dec.mp4"
+  }
+ ]
+}

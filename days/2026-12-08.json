@@ -1,0 +1,38 @@
+{
+ "дата": "2026-12-08",
+ "заданий": 3,
+ "задания": [
+  {
+   "date": "08.12.2026",
+   "time": "06:30",
+   "platform": "Pinterest",
+   "file": "pin_dec08.jpg",
+   "caption": "Nobody eats first at our table\n\nBread goes left, salt goes right, and somebody always takes the last piece \"for later\" and eats it standing at the counter. A house is mostly this: food moving between hands. #diningroom #family #gatherings #homedecor",
+   "link": "https://chief-pilot963.github.io/ses-landing/index.html",
+   "board": "Stories About Homes",
+   "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
+   "note": "",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec08.jpg"
+  },
+  {
+   "date": "08.12.2026",
+   "time": "19:00",
+   "platform": "Facebook (Reels)",
+   "file": "fb_12_basseyn.mp4",
+   "caption": "The pool was the dumbest purchase of our lives. Nobody told us it needs a cover, cleaning, chemicals and a small fortune in electricity, and nobody mentioned that for six months of the year it just sits there full of dead leaves, quietly judging us. I have spent entire Saturdays with a net on a pole, in a hat, negotiating with a filter that has moods. And yet — every July, when the kids come out of the house at full speed and hit the water screaming, I stand by the fence and quietly decide it was worth it. Every single year. Then October comes and I take it all back. Don't tell my wife. She was right. She was right in the shop, she was right for six years, and I will deny this if asked.",
+   "where": "Страница SES → Reels → загрузить файл → подпись",
+   "note": "вертикальное видео, выкладывать именно через поток Reels",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/fb_12_basseyn.mp4"
+  },
+  {
+   "date": "08.12.2026",
+   "time": "19:00",
+   "platform": "TikTok",
+   "file": "tt_08dec.mp4",
+   "caption": "Garden came back on its own.\n\nWe planted nothing last spring. Too busy, too late, gave up. And then in July the old bed came back by itself — flowers from seeds that fell two summers ago, right where the tomatoes used to be. We did nothing and got a garden. Sometimes that's the whole trick.",
+   "where": "TikTok Studio → Upload → подпись из текста",
+   "note": "перед первой публикацией проверить профиль: выходили ли ролики 01 и 02 декабря",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/tt_08dec.mp4"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "дата": "2026-12-12",
+ "заданий": 1,
+ "задания": [
+  {
+   "date": "12.12.2026",
+   "time": "19:00",
+   "platform": "Facebook (Reels)",
+   "file": "fb_04_zapahi.mp4",
+   "caption": "Here's something I keep thinking about. We measure homes in rooms. My grandmother measured hers in smells — coffee in the kitchen, mothballs in the wardrobe, my grandfather's tobacco on the stairwell landing. She didn't need a calendar. She could tell you the season by what drifted out of the kitchen window: lilac in May, wet leaves in October, and in winter, the potatoes she boiled for the dog. When we sold her house, the new owners painted everything white and put in new floors, and I stood in the hallway and it smelled of nothing at all. I thought that was the saddest part, more than the empty rooms. A house isn't square feet. It's the smells that decide to stay with you forever.",
+   "where": "Страница SES → Reels → загрузить файл → подпись",
+   "note": "вертикальное видео, выкладывать именно через поток Reels",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/fb_04_zapahi.mp4"
+  }
+ ]
+}

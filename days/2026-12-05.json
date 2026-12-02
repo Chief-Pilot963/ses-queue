@@ -1,0 +1,38 @@
+{
+ "дата": "2026-12-05",
+ "заданий": 3,
+ "задания": [
+  {
+   "date": "05.12.2026",
+   "time": "06:30",
+   "platform": "Pinterest",
+   "file": "pin_dec05.jpg",
+   "caption": "The first cold evening we got the fire right\n\nPaper, kindling, one bad decision with too much wood — and then the whole room turned orange and the cold evening was suddenly ours. Twelve years of renting, and never once a fireplace. #fireplace #cozyhome #winter #hygge",
+   "link": "https://chief-pilot963.github.io/ses-landing/teams.html",
+   "board": "Stories About Homes",
+   "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
+   "note": "",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec05.jpg"
+  },
+  {
+   "date": "05.12.2026",
+   "time": "19:00",
+   "platform": "Facebook (Reels)",
+   "file": "fb_08_pustoy_dom.mp4",
+   "caption": "He bought the house a month after his wife left. Everybody said: mistake, too big, too empty, four bedrooms for one man and a dog. The first winter he heated one room and let the rest go cold, and he slept on the sofa because the bedroom was on the wrong side of the house. But he told me why he did it, standing in that empty front room: the walls needed to hear someone breathe again. Three years later he remarried, and their daughter was born in the small room over the kitchen — the one he'd kept warm all winter because it got the morning sun. The house is loud again. Bikes in the hallway, a swing in the yard, someone always running up the stairs. An empty house isn't the end. Sometimes it's just a house waiting for the right people.",
+   "where": "Страница SES → Reels → загрузить файл → подпись",
+   "note": "вертикальное видео, выкладывать именно через поток Reels",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/fb_08_pustoy_dom.mp4"
+  },
+  {
+   "date": "05.12.2026",
+   "time": "19:00",
+   "platform": "TikTok",
+   "file": "tt_05dec.mp4",
+   "caption": "First winter in a new house.\n\nFirst winter in a house of your own, and the snow teaches you things nobody mentions. Which door freezes shut. Where the draft comes in under the kitchen window. That the mailbox disappears for four days. You shovel the same path every morning and by February you know every crack in that concrete like a face.",
+   "where": "TikTok Studio → Upload → подпись из текста",
+   "note": "перед первой публикацией проверить профиль: выходили ли ролики 01 и 02 декабря",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/tt_05dec.mp4"
+  }
+ ]
+}

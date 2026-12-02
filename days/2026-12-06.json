@@ -1,0 +1,38 @@
+{
+ "дата": "2026-12-06",
+ "заданий": 3,
+ "задания": [
+  {
+   "date": "06.12.2026",
+   "time": "06:30",
+   "platform": "Pinterest",
+   "file": "pin_dec06.jpg",
+   "caption": "We bought the plainest house on the street\n\nEveryone else had porches, brick, shutters. Ours was a white box with good windows. Twelve years later the plain house is the one people slow down in front of. Light is the whole trick. #firsthome #homebuying #curbappeal #newhome",
+   "link": "https://chief-pilot963.github.io/ses-landing/index.html",
+   "board": "First Home",
+   "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
+   "note": "",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec06.jpg"
+  },
+  {
+   "date": "06.12.2026",
+   "time": "19:00",
+   "platform": "Facebook (Reels)",
+   "file": "fb_10_rozy.mp4",
+   "caption": "The old man down our street has lived in the same house for fifty years. Same mailbox, same cracked path, same roses along the fence that his wife planted in the spring of 1976. When developers offered him double what the place was worth, he said no — and then he explained it to me in a way I still think about. \"I'm not turning down your money,\" he told them. \"I'm turning down the part of me that would forget my wife watering those roses.\" He waters them himself now, every evening in summer, one slow lap along the fence with a green can, talking to nobody in particular. The house next to him sold twice in the time I've lived here. Some things you don't sell. Sell them and you sell your past with them.",
+   "where": "Страница SES → Reels → загрузить файл → подпись",
+   "note": "вертикальное видео, выкладывать именно через поток Reels",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/fb_10_rozy.mp4"
+  },
+  {
+   "date": "06.12.2026",
+   "time": "19:00",
+   "platform": "TikTok",
+   "file": "tt_06dec.mp4",
+   "caption": "Kitchen radio in the morning.\n\nThere was an old radio left in our kitchen when we moved in. Previous owners didn't want it. It has two knobs and one station comes in, badly. I turned it on the first morning just to hear whether it worked. Now it's on before the coffee. The house had a soundtrack before we got here. We just found it.",
+   "where": "TikTok Studio → Upload → подпись из текста",
+   "note": "перед первой публикацией проверить профиль: выходили ли ролики 01 и 02 декабря",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/tt_06dec.mp4"
+  }
+ ]
+}

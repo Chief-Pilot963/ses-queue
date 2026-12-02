@@ -1,0 +1,38 @@
+{
+ "дата": "2026-12-09",
+ "заданий": 3,
+ "задания": [
+  {
+   "date": "09.12.2026",
+   "time": "06:30",
+   "platform": "Pinterest",
+   "file": "pin_dec09.jpg",
+   "caption": "The arch came with the house\n\nThe first owners planted an arch forty years ago and then left it behind, along with the roses climbing it. Every summer it does their work for them, and we just get to stand under it. #garden #roses #oldhouses #homesweethome",
+   "link": "https://chief-pilot963.github.io/ses-landing/index.html",
+   "board": "Old Houses",
+   "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
+   "note": "",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec09.jpg"
+  },
+  {
+   "date": "09.12.2026",
+   "time": "19:00",
+   "platform": "Facebook (Reels)",
+   "file": "fb_13_pomidory.mp4",
+   "caption": "My neighbour grows tomatoes and gives them away like keeping them all would be a crime. First year in my house I planted twelve things and nine of them died — the courgettes went first, then everything I'd been most confident about. She never once laughed. She walked over, looked at the wreck of my little bed, and said the line I still use: \"Some years the garden wins, some years you win. Next spring, we start over.\" Then she handed me a bucket of hers, with dirt still on them, and told me which ones to eat first. I planted again in April. Eight survived. Turns out a garden is not about tomatoes. It's about the person who shows up with the bucket.",
+   "where": "Страница SES → Reels → загрузить файл → подпись",
+   "note": "вертикальное видео, выкладывать именно через поток Reels",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/fb_13_pomidory.mp4"
+  },
+  {
+   "date": "09.12.2026",
+   "time": "19:00",
+   "platform": "TikTok",
+   "file": "tt_09dec.mp4",
+   "caption": "Light on for someone coming home.\n\nThe light above the stairs stays on until everyone is in. My father did it, and I never asked why. Now I do it too, and I understand: it's not about the hallway. It's the one thing you can still do for somebody who isn't home yet. A lamp on the landing says: I'm still up. Come in.",
+   "where": "TikTok Studio → Upload → подпись из текста",
+   "note": "перед первой публикацией проверить профиль: выходили ли ролики 01 и 02 декабря",
+   "file_url": "https://chief-pilot963.github.io/ses-queue/files/tt_09dec.mp4"
+  }
+ ]
+}
