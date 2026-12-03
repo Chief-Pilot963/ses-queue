@@ -1,0 +1,36 @@
+READER NOTES — 30-minute check by a native US English speaker
+Document: "Build Your Own Retirement Savings: A 90-Day System" (18 pages, PDF).
+
+WHO IT IS FOR
+US readers aged 25 to 50 who want to start or restart retirement saving. The guide is sold as a
+one-time PDF. It is general financial education, not personal advice.
+
+WHAT IT IS NOT
+It is not a rewrite job. Do not change the structure, do not touch any number, and do not add
+recommendations about what anyone should buy. The numbers come from the IRS (Notice 2025-67) and
+were checked line by line.
+
+WHAT I NEED FROM YOU — FOUR QUESTIONS
+1. Does any sentence sound as though it was written by someone who is not a native speaker?
+   Mark it and, if you can, say what an American would write instead.
+2. Is there a place where you would expect a different word — the term a US reader would use for
+   that thing (plan, account, transfer, statement, fees)?
+3. Does anything read like a promise of a result, or like advice on what to do with your money?
+   Anything that could be read that way matters, even if it was not intended.
+4. Did you have to read any sentence twice to understand it? Those are the ones I will rewrite.
+
+HOW TO MARK
+Any format is fine — comments in the PDF, a list in an email, or a marked-up copy. Page number plus
+the first few words is enough. If a paragraph is fine, say nothing about it.
+
+HOW LONG
+Most of it reads fast. Thirty to forty minutes for the whole document, less if you only flag
+problems.
+
+SOURCE OF THE FIGURES (for your own check)
+IRS Notice 2025-67 and IRS news release IR-2025-111 of November 13, 2025: 401(k), 403(b),
+governmental 457 and TSP employee limit $24,500 for 2026; catch-up $8,000 at 50+, $11,250 at
+60-63; IRA $7,500 plus $1,100 catch-up; traditional IRA deduction phase-outs $81,000-91,000
+(single, covered), $129,000-149,000 (joint, contributor covered), $242,000-252,000 (contributor not
+covered, spouse covered); Roth IRA phase-outs $153,000-168,000 (single, head of household) and
+$242,000-252,000 (joint); Saver's Credit income limits $80,500 / $60,375 / $40,250.
