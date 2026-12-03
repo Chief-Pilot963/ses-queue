@@ -1,7 +1,17 @@
 {
  "дата": "2026-12-13",
- "заданий": 1,
+ "заданий": 2,
  "задания": [
+  {
+   "date": "13.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "A month after closing I send a short note: how is the house, what have you found that we did not know about, is there anything you would do differently.\n\nHalf of my next listings come from that message, and it takes four minutes. The sellers who answer are the ones who call me again when their daughter buys a flat, or when a neighbour asks who sold the house down the street.\n\nMost agents treat closing as the end of the relationship. It is the only moment when the seller has nothing left to want from you, which makes it the most honest one.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
+  },
   {
    "date": "13.12.2026",
    "time": "19:00",

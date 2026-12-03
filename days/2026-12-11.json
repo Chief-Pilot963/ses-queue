@@ -1,7 +1,17 @@
 {
  "дата": "2026-12-11",
- "заданий": 1,
+ "заданий": 2,
  "задания": [
+  {
+   "date": "11.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "Before photographs I ask the seller one question: what do you want a buyer to remember about this house tonight, when they are scrolling in bed?\n\nThen we photograph that. One good frame of the light in the hallway beats twelve of the furniture. Personal things come out, plants stay, the car leaves the driveway, and nobody needs to see the laundry room.\n\nBuyers do not decide on square metres in photographs. They decide whether they can see themselves in the room, which is a different question entirely.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
+  },
   {
    "date": "11.12.2026",
    "time": "19:00",

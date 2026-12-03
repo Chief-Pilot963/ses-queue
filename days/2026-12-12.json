@@ -1,7 +1,17 @@
 {
  "дата": "2026-12-12",
- "заданий": 1,
+ "заданий": 2,
  "задания": [
+  {
+   "date": "12.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "The first visit is curiosity. The second visit is a decision, and most sellers do not prepare for it.\n\nBefore a second showing I ask the seller to leave the house for an hour and take the dog. I check the same three things a buyer checks second time around, because the second time they are not looking at the house — they are looking for reasons to say no.\n\nA second visit that ends with a question about the boiler is better than one that ends with a compliment about the kitchen.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
+  },
   {
    "date": "12.12.2026",
    "time": "19:00",

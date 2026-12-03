@@ -1,6 +1,6 @@
 {
  "дата": "2026-12-06",
- "заданий": 3,
+ "заданий": 4,
  "задания": [
   {
    "date": "06.12.2026",
@@ -13,6 +13,16 @@
    "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
    "note": "",
    "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec06.jpg"
+  },
+  {
+   "date": "06.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "The pricing conversation goes badly when it starts with a number.\n\nI ask three things first: what did you pay for the house and when, what have you changed since, and what is the number below which you would rather stay. That last answer is the one sellers rarely say out loud, and it is the one that decides whether the listing survives the first two weeks.\n\nOnly then do we look at what sold around them. When the seller sees their own number arrive from their own answers, the price stops being my opinion.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
   },
   {
    "date": "06.12.2026",

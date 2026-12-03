@@ -1,6 +1,6 @@
 {
  "дата": "2026-12-04",
- "заданий": 3,
+ "заданий": 4,
  "задания": [
   {
    "date": "04.12.2026",
@@ -13,6 +13,16 @@
    "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
    "note": "",
    "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec04.jpg"
+  },
+  {
+   "date": "04.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "The first conversation with a seller usually starts with price. That is the worst place to start.\n\nBefore any figure, I ask three questions: what made you decide to move now, what would make this sale a failure for you, and what have you already told your family about it. The answers decide how the next two months run. A seller who says \"just get me the highest number\" is usually the seller nobody has asked anything for years.\n\nPrice belongs after those three answers, not before them.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
   },
   {
    "date": "04.12.2026",

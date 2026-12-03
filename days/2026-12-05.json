@@ -1,6 +1,6 @@
 {
  "дата": "2026-12-05",
- "заданий": 3,
+ "заданий": 4,
  "задания": [
   {
    "date": "05.12.2026",
@@ -13,6 +13,16 @@
    "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
    "note": "",
    "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec05.jpg"
+  },
+  {
+   "date": "05.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "House preparation is not a list of chores. It happens at a kitchen table, one room at a time, with the seller.\n\nFor each room I ask what they want a buyer to feel standing in it, then we take things out until only that feeling is left. Half of the work is deciding what not to do — the repairs that will not return their cost, the paint that will not change anybody's decision.\n\nA seller who understands why a room is being emptied will keep it that way for the whole listing. A seller handed a to-do list will not.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
   },
   {
    "date": "05.12.2026",

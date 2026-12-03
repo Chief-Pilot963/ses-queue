@@ -1,6 +1,6 @@
 {
  "дата": "2026-12-08",
- "заданий": 3,
+ "заданий": 4,
  "задания": [
   {
    "date": "08.12.2026",
@@ -13,6 +13,16 @@
    "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
    "note": "",
    "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec08.jpg"
+  },
+  {
+   "date": "08.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "Every offer looks like a number. Almost none of them is only a number.\n\nFinancing, the closing date, what the buyer wants left behind, how many things they can still walk away over — all of it changes what the seller actually gets. I put the offer in front of the seller as four lines, not one: money, timing, certainty, and what still has to be negotiated.\n\nA slightly lower offer with a clean file beats a higher one that can fall apart in week five. Sellers only believe that once they have seen it laid out.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
   },
   {
    "date": "08.12.2026",

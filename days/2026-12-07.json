@@ -1,6 +1,6 @@
 {
  "дата": "2026-12-07",
- "заданий": 3,
+ "заданий": 4,
  "задания": [
   {
    "date": "07.12.2026",
@@ -13,6 +13,16 @@
    "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
    "note": "",
    "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec07.jpg"
+  },
+  {
+   "date": "07.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "The first week tells you almost everything, and sellers hear almost none of it.\n\nI send three things after the first showings: how many people came, what they said when they thought I was not listening, and what I would change if nothing moves by Sunday. No compliments, no reassurance.\n\nMost sellers can take bad news in the first week. What they cannot take is silence, and then a suggestion to drop the price in week six as if it came from nowhere.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
   },
   {
    "date": "07.12.2026",

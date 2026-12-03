@@ -1,6 +1,6 @@
 {
  "дата": "2026-12-10",
- "заданий": 3,
+ "заданий": 4,
  "задания": [
   {
    "date": "10.12.2026",
@@ -13,6 +13,16 @@
    "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
    "note": "",
    "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec10.jpg"
+  },
+  {
+   "date": "10.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "A weekly update to a seller should be four lines long: what happened, what it means, what we change, what I need from you.\n\nAnything longer stops being read. Anything shorter stops being trusted. The value is not the news, it is that the seller opens the message on the same day every week and never has to ask where things stand.\n\nI have never lost a listing because the update was short. I have lost the conversation because there was no update at all.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
   },
   {
    "date": "10.12.2026",

@@ -1,6 +1,6 @@
 {
  "дата": "2026-12-09",
- "заданий": 3,
+ "заданий": 4,
  "задания": [
   {
    "date": "09.12.2026",
@@ -13,6 +13,16 @@
    "where": "Создать пин → заголовок и описание → ссылка → доска → опубликовать",
    "note": "",
    "file_url": "https://chief-pilot963.github.io/ses-queue/files/pin_dec09.jpg"
+  },
+  {
+   "date": "09.12.2026",
+   "time": "18:00",
+   "platform": "LinkedIn",
+   "file": "",
+   "caption": "The weeks after a contract is signed are where sellers get lost, because the work disappears from their side of the table.\n\nI tell them at signing what happens next and when: inspection, appraisal, documents, the day the money moves. Then I send a short line at each step, even when there is nothing new to say. \"Nothing new\" is information too.\n\nMost of the anxiety in that period is not about the sale. It is about not knowing whether anything is happening at all.",
+   "where": "Страница SES в LinkedIn → Создать публикацию → вставить текст",
+   "note": "пост без файла; картинку не добавлять",
+   "file_url": ""
   },
   {
    "date": "09.12.2026",
