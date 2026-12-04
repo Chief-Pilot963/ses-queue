@@ -1,7 +1,25 @@
 {
  "дата": "2026-12-04",
- "заданий": 4,
+ "заданий": 6,
  "задания": [
+  {
+   "date": "04.12.2026",
+   "time": "19:00",
+   "platform": "TikTok (долг)",
+   "file": "tt_01dec.mp4",
+   "caption": "Old house night sounds.\n\nYou learn a house at night. Ours talks: the third step, the door frame in the hallway, something in the attic that settles at half past one. First month I got up every time. Now I just listen. It's not noises. It's the house telling me it's still here, and so am I.",
+   "where": "TikTok Studio → Upload → подпись из задания",
+   "note": "пропущенный день, публиковать сразу после сегодняшнего или перед ним"
+  },
+  {
+   "date": "04.12.2026",
+   "time": "19:00",
+   "platform": "TikTok (долг)",
+   "file": "tt_02dec.mp4",
+   "caption": "Sunset light in kitchen.\n\nOur kitchen faces the wrong way. No morning sun, everyone told us that was a problem. But at twenty past five in winter the whole room turns the colour of honey, and the kettle and the tiles and the plate on the counter all go with it. Five minutes a day. Best five minutes in the house.",
+   "where": "TikTok Studio → Upload → подпись из задания",
+   "note": "пропущенный день, публиковать сразу после сегодняшнего или перед ним"
+  },
   {
    "date": "04.12.2026",
    "time": "06:30",
